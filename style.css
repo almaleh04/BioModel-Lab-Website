@@ -49,7 +49,7 @@ nav a:hover {
     background: linear-gradient(135deg, #0f172a, #164e63);
     color: white;
     text-align: center;
-    padding: 100px 10%;
+    padding: 80px 10%;
 }
 
 .subtitle {
@@ -69,6 +69,15 @@ nav a:hover {
 .hero p {
     max-width: 850px;
     margin: 20px auto;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 10px;
 }
 
 .btn {
@@ -139,6 +148,44 @@ nav a:hover {
     font-size: 32px;
     font-weight: bold;
     color: #0891b2;
+}
+
+.science-image {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.image-gallery .science-image {
+    width: 100%;
+    max-width: 350px;
+    margin: 0;
+}
+
+.scientific-figure {
+    max-width: 750px;
+    margin: 40px auto 0;
+    text-align: center;
+}
+
+.scientific-figure figcaption {
+    color: #475569;
+    font-size: 14px;
+    font-style: italic;
+    max-width: 650px;
+    margin: 15px auto;
 }
 
 .dark-section {
@@ -324,6 +371,28 @@ tbody tr:hover {
     text-decoration: underline;
 }
 
+.image-credits {
+    background-color: #e0f2fe;
+    text-align: center;
+    padding: 30px 8%;
+    font-size: 14px;
+}
+
+.image-credits h2 {
+    color: #0e7490;
+    font-size: 23px;
+}
+
+.image-credits a {
+    color: #0e7490;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.image-credits a:hover {
+    text-decoration: underline;
+}
+
 footer {
     background-color: #0f172a;
     color: white;
@@ -363,7 +432,8 @@ footer a {
 
     .cards,
     .dashboard,
-    .workflow {
+    .workflow,
+    .image-gallery {
         flex-direction: column;
     }
 
@@ -385,5 +455,22 @@ footer a {
 
     .chart {
         padding: 20px;
+    }
+
+    .hero-image {
+        max-width: 280px;
+    }
+
+    .science-image {
+        max-width: 100%;
+    }
+
+    .image-gallery .science-image {
+        max-width: 300px;
+    }
+
+    th,
+    td {
+        padding: 10px;
     }
 }
