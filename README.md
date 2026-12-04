@@ -38,7 +38,7 @@ An educational website exploring the intersection of computer science, mathemati
 
 ## Live Website
 
-https://almaleh04.github.io/biomodel-lab/
+https://almaleh04.github.io/BioModel-Lab-Website/
 
 ## Model Limitations
 
